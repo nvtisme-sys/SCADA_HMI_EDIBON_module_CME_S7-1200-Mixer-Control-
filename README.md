@@ -21,7 +21,7 @@ The project was developed as part of the SCADA course (EMA3135) at the Universit
 
 ## 2. SCADA Interface
 
-![WinCC Mixer Control System](Images/WinCC_Screen_Mixer.webp)
+![WinCC Mixer Control System](Images/WinCC_Screen_Mixer.png)
 
 The WinCC interface provides:
 
